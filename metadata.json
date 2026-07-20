@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Growth",
+  "description": "Website institucional e interativo para a Pixel Growth, agência premium especializada em marketing digital, tráfego pago, branding, SEO e design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
